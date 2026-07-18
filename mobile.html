@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101617">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>地球 online / 手机端</title>
+  <link rel="stylesheet" href="mobile.css?v=20260718-mobile">
+</head>
+<body>
+  <main class="mobile-app">
+    <header class="mobile-topbar"><div class="mobile-brand"><span>◉</span><div><b>地球 online</b><small>MOBILE WORLD</small></div></div><button id="mobileNotify" aria-label="开启提醒">铃</button></header>
+    <section class="mobile-greeting"><p id="mobileDate">EARTH / TODAY</p><h1>今天，也可以<br><strong>慢慢来。</strong></h1><p>离开电脑后，继续照顾自己的生活轨道。</p></section>
+    <section class="mobile-status"><div><small>今日能量</small><b id="mobileEnergy">72</b></div><div><small>累计经验</small><b id="mobileXp">0</b></div><div><small>连续上线</small><b id="mobileStreak">0</b></div></section>
+    <section class="mobile-task"><div class="mobile-section-label"><span>01 / TODAY MISSION</span><button id="mobileReroll">换一个</button></div><div class="mobile-task-art"><img src="listenhub-20260716-235505-as9js5.png" alt="像素风地球办公室角色"><span>EARTH ONLINE / FIELD NOTE</span></div><p class="mobile-tag" id="mobileTaskTag">通用生活任务</p><h2 id="mobileTaskTitle">给今天的自己留一句话</h2><p id="mobileTaskDescription">写下现在最需要被记住的一件小事，让今天留下一个轻微但真实的坐标。</p><textarea id="mobileProof" placeholder="写下你的完成结果…"></textarea><button class="mobile-primary" id="mobileComplete">提交完成 <span>+28 XP</span></button></section>
+    <section class="mobile-quick"><div class="mobile-section-label"><span>02 / QUICK ACCESS</span></div><div class="quick-grid"><button data-action="memo"><b>便签</b><small>记住一件事</small></button><button data-action="community"><b>社区</b><small>看看大家</small></button><button data-action="pk"><b>PK</b><small>今日碰一碰</small></button><button data-action="desktop"><b>电脑端</b><small>继续工作轨道</small></button></div></section>
+    <section class="mobile-feed"><div class="mobile-section-label"><span>03 / COMMUNITY SIGNALS</span><a href="/index.html">完整社区</a></div><div id="mobilePosts"><div class="feed-empty">正在接收地球信号…</div></div></section>
+    <nav class="mobile-nav"><button class="active">⌂<span>今日</span></button><button data-action="community">◌<span>社区</span></button><button data-action="memo">□<span>备忘录</span></button><button data-action="desktop">◉<span>我的</span></button></nav>
+  </main>
+  <div class="mobile-toast" id="mobileToast"></div>
+  <script src="mobile.js?v=20260718-mobile"></script>
+</body>
+</html>

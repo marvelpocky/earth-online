@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: earth-online-beta
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NOTION_TOKEN
+        sync: false
+      - key: NOTION_FORUM_DB
+        value: 39ffe48eb5f78044a4f6db30c3270950
+      - key: NOTION_LEADERBOARD_DB
+        value: 39ffe48eb5f780da844de7a099798098

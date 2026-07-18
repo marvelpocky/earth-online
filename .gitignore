@@ -1,0 +1,16 @@
+# Archives
+releases/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Node
+node_modules/
