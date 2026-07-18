@@ -14,3 +14,11 @@ Thumbs.db
 
 # Node
 node_modules/
+
+# Electron build artifacts
+electron-app/dist/
+electron-app/node_modules/
+electron-app/package-lock.json
+
+# Release archives
+releases/*.dmg
